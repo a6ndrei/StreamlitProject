@@ -1,0 +1,51 @@
+id,denumire,cantitate_vanduta,categorie,echipa,stoc,rating,pret
+18,tricou Real Madrid,11,tricou,steaua,100,10,200
+23,tricou Napoli,11,tricou,steaua,100,10,200
+32,sort Barcelona,11,tricou,steaua,100,10,200
+45,tricou PSG,11,tricou,steaua,100,10,200
+57,sort Real Madrid,11,tricou,steaua,100,10,200
+67,tricou Barcelona,11,tricou,steaua,100,10,200
+76,hanorac PSG,11,tricou,steaua,100,10,200
+85,hanorac Manchester City,11,tricou,steaua,100,10,200
+89,hanorac PSG,11,tricou,steaua,100,10,200
+98,sort PSG,11,tricou,steaua,100,10,200
+110,hanorac PSG,11,tricou,steaua,100,10,200
+122,sort AC Milan,11,tricou,steaua,100,10,200
+132,tricou Liverpool,11,tricou,steaua,100,10,200
+134,hanorac Liverpool,11,tricou,steaua,100,10,200
+139,hanorac Barcelona,11,tricou,steaua,100,10,200
+144,hanorac AC Milan,11,tricou,venezia,100,10,200
+153,tricou Bayern,11,tricou,venezia,100,10,100
+164,tricou PSG,11,tricou,venezia,100,10,100
+172,hanorac PSG,11,tricou,venezia,150,8,100
+184,hanorac Liverpool,11,tricou,venezia,150,8,100
+193,sort Bayern,11,sort,venezia,150,8,100
+200,sort PSG,11,sort,venezia,150,8,100
+212,hanorac Barcelona,11,sort,venezia,150,8,100
+224,hanorac AC Milan,11,sort,venezia,150,8,100
+234,sort Manchester City,11,sort,venezia,150,8,100
+240,tricou Barcelona,11,sort,venezia,150,8,100
+242,hanorac PSG,11,sort,venezia,150,8,100
+248,sort Manchester City,11,sort,venezia,150,8,100
+254,sort Real Madrid,11,sort,venezia,150,8,100
+261,hanorac Manchester City,11,sort,venezia,150,8,100
+269,hanorac PSG,11,sort,venezia,150,8,100
+274,hanorac Real Madrid,11,sort,venezia,150,8,100
+281,hanorac Bayern,11,sort,venezia,150,8,100
+291,sort Manchester City,11,sort,venezia,150,8,100
+293,tricou AC Milan,11,sort,venezia,150,8,100
+303,tricou Bayern,11,sort,venezia,150,8,100
+311,hanorac Bayern,11,sort,venezia,150,8,100
+323,sort Bayern,11,sort,venezia,150,8,100
+331,hanorac Real Madrid,11,sort,venezia,150,8,100
+342,sort Napoli,11,sort,venezia,150,8,100
+350,tricou Liverpool,11,sort,venezia,150,8,100
+361,hanorac Liverpool,11,sort,venezia,150,8,100
+363,hanorac PSG,11,sort,venezia,150,8,100
+372,tricou Manchester City,11,sort,venezia,150,8,100
+377,sort AC Milan,11,sort,venezia,150,8,100
+382,hanorac Bayern,11,sort,venezia,150,8,100
+393,tricou PSG,11,sort,venezia,150,8,100
+402,hanorac Real Madrid,11,sort,venezia,150,8,100
+410,sort PSG,11,sort,venezia,150,8,100
+418,sort Barcelona,11,sort,venezia,150,8,100
